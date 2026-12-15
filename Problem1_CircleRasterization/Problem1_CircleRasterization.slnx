@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Problem1_CircleRasterization.vcxproj" Id="45d86001-0a46-44be-9ad0-63fcb7648633" />
+</Solution>

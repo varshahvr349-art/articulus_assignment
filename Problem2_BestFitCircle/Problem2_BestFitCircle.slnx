@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Problem2_BestFitCircle.vcxproj" Id="eb6cb62d-9741-467d-a2bc-9e6332f785e1" />
+</Solution>
